@@ -12,7 +12,7 @@
 
 ## Objetivo do projeto.
 
-Projeto de segurança para uma máquina de corte tem como objetivo implementar proteção para o operador da máquina mediante sensores complementando 3 etapas. Os sensores implementados serão o *Sensor de força*: que tem como proposito detectar a pressão dos antebraços do operador da máquina enquanto ele os apoia encima da máquina de corte assim justificando a sua presença na operação maquinaria. *Sensor de presença*: O seu propósito e validar que o operador da máquina esteja no lugar adequado para operar a máquina de corte. *Fotoresistor* o seu propósito é manter o operador da máquina de corte dentro dos limites necessarios para ser operada, será implementado um alerta de sonora de ultrapasagem dos limite dando continuidade com uma interrupção autómatica do processo de corte para evitar accidentes.
+Projeto de segurança para uma máquina de corte tem como objetivo implementar proteção para o operador da máquina mediante sensores complementando 3 etapas. Os sensores implementados serão o *Sensor de força*: que tem como proposito detectar a pressão dos antebraços do operador da máquina enquanto ele os apoia encima da máquina de corte assim justificando a sua presença na operação maquinaria. *Sensor de ultrasónico*: O seu propósito e validar que o operador da máquina esteja no lugar adequado para operar a máquina de corte. *Fotoresistor* o seu propósito é manter o operador da máquina de corte dentro dos limites necessarios para ser operada, será implementado um alerta de sonora de ultrapasagem dos limite dando continuidade com uma interrupção autómatica do processo de corte para evitar accidentes.
 
 ## Peças utilizadas
 
@@ -23,7 +23,7 @@ Projeto de segurança para uma máquina de corte tem como objetivo implementar p
 5. Led.
 6. Resitores.
 7. Sensor de força.
-8. Sensor de presença.
+8. Sensor de ultrasónico.
 9. Fotoresitor.
 10. Cabos jumper.
 11. Laser.
@@ -34,9 +34,9 @@ Sensor de força (R$46.89).
 
 url: https://www.mercadolivre.com.br/sensor-de-pressao-membrana-resistiva-fsr402/up/MLBU2457188038#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=2b0e54da-498a-487e-9cd6-a6f3028de20c&overlay_label_capability=not_apply&wid=MLB3884018385&sid=search
 
-Sensor de presença (R$20).
+Sensor ultrasónico (R$9,80).
 
-url: https://www.mercadolivre.com.br/sensor-pir-presenca-movimento-hc-sr501-hcsr501-sr501-arduino/p/MLB2039719726#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=product&tracking_id=8c898878-000f-4896-85a0-6a57badec135&overlay_label_capability=not_apply&wid=MLB869770202&sid=search
+url: https://www.robocore.net/sensor-robo/sensor-de-distancia-ultrassonico-hc-sr04
 
 10 Fotoresistor (R$17.90). 
 
@@ -50,7 +50,7 @@ BlackBoard UNO R3 (R$93.95).
 
 url: https://www.robocore.net/placa-robocore/arduino-blackboard
 
-Custos totais incluindo os outros items faltantes com o valor de 50$:  **R$ 328.74**
+Custos totais incluindo os outros items faltantes com o valor de 50$:  **R$ 317,8**
 
 
 
